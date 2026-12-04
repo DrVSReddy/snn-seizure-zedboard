@@ -1,0 +1,20 @@
+# data and generated outputs
+data/
+results/*/
+results_labgpu/
+hardware/sim/work*/
+hardware/board/runs/
+hardware/power/work*/
+hardware/vivado/proj/
+hardware/vivado/logs/
+hardware/vivado/reports/
+*.dcp
+*.log
+*.jou
+*.pb
+*.wdb
+.Xil/
+# python
+.venv/
+__pycache__/
+*.pyc

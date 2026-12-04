@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.11
+mne>=1.6
+scikit-learn>=1.4
+torch>=2.2
+snntorch>=0.9
+brevitas>=0.10
+tqdm>=4.66
+matplotlib>=3.8

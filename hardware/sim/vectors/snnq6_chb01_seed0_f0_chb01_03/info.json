@@ -1,0 +1,26 @@
+{
+  "run": "snnq6_chb01_seed0",
+  "fold": 0,
+  "recording": "chb01_03",
+  "windows": 900,
+  "exponents_m": [
+    5,
+    5
+  ],
+  "mo": 6,
+  "k": 3,
+  "gate_thr": 7252.21,
+  "gate_thr_int": 7253,
+  "gate_on_windows": 33,
+  "u_max": [
+    3120,
+    2076
+  ],
+  "input_spikes_total": 338984,
+  "l1_spikes_total": 1695551,
+  "l2_spikes_total": 2672261,
+  "weights_sha256": "85f714d724a82e4ee9a92bdeaf9015353ebfa1ea4a1bc25b4082aa05ffa84ed4",
+  "lanes": 16,
+  "wbits": 6,
+  "T": 128
+}
