@@ -1,0 +1,210 @@
+{
+  "SNN no gate": {
+    "patients": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb07",
+      "chb08",
+      "chb09",
+      "chb10",
+      "chb11",
+      "chb12",
+      "chb13",
+      "chb14",
+      "chb15",
+      "chb16",
+      "chb17",
+      "chb18",
+      "chb19",
+      "chb20",
+      "chb21",
+      "chb22",
+      "chb23",
+      "chb24"
+    ],
+    "fixed": {
+      "detected": 180,
+      "seizures": 185,
+      "false_alarms": 3133,
+      "hours": 383.7444444444444,
+      "sens_pct": 97.29729729729729,
+      "fa_per_h": 8.164287575643513
+    },
+    "orig": {
+      "detected": 171,
+      "seizures": 185,
+      "false_alarms": 1081,
+      "hours": 383.7444444444444,
+      "sens_pct": 92.43243243243244,
+      "fa_per_h": 2.816978892202566
+    },
+    "nested": {
+      "detected": 175,
+      "seizures": 185,
+      "false_alarms": 629,
+      "hours": 383.7444444444444,
+      "sens_pct": 94.5945945945946,
+      "fa_per_h": 1.6391116773315575
+    }
+  },
+  "SNN gate q0": {
+    "patients": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb07",
+      "chb08",
+      "chb09",
+      "chb10",
+      "chb11",
+      "chb12",
+      "chb13",
+      "chb14",
+      "chb15",
+      "chb16",
+      "chb17",
+      "chb18",
+      "chb19",
+      "chb20",
+      "chb21",
+      "chb22",
+      "chb23",
+      "chb24"
+    ],
+    "fixed": {
+      "detected": 178,
+      "seizures": 185,
+      "false_alarms": 1249,
+      "hours": 383.7444444444444,
+      "sens_pct": 96.21621621621621,
+      "fa_per_h": 3.2547702464024093
+    },
+    "orig": {
+      "detected": 169,
+      "seizures": 185,
+      "false_alarms": 608,
+      "hours": 383.7444444444444,
+      "sens_pct": 91.35135135135135,
+      "fa_per_h": 1.584387758056577
+    },
+    "nested": {
+      "detected": 170,
+      "seizures": 185,
+      "false_alarms": 239,
+      "hours": 383.7444444444444,
+      "sens_pct": 91.89189189189189,
+      "fa_per_h": 0.6228103193676348
+    }
+  },
+  "SNN gate q1": {
+    "patients": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb07",
+      "chb08",
+      "chb09",
+      "chb10",
+      "chb11",
+      "chb12",
+      "chb13",
+      "chb14",
+      "chb15",
+      "chb16",
+      "chb17",
+      "chb18",
+      "chb19",
+      "chb20",
+      "chb21",
+      "chb22",
+      "chb23",
+      "chb24"
+    ],
+    "fixed": {
+      "detected": 177,
+      "seizures": 185,
+      "false_alarms": 1002,
+      "hours": 383.7444444444444,
+      "sens_pct": 95.67567567567568,
+      "fa_per_h": 2.611112719691925
+    },
+    "orig": {
+      "detected": 169,
+      "seizures": 185,
+      "false_alarms": 429,
+      "hours": 383.7444444444444,
+      "sens_pct": 91.35135135135135,
+      "fa_per_h": 1.117931493760315
+    },
+    "nested": {
+      "detected": 170,
+      "seizures": 185,
+      "false_alarms": 199,
+      "hours": 383.7444444444444,
+      "sens_pct": 91.89189189189189,
+      "fa_per_h": 0.5185742826533862
+    }
+  },
+  "CNN 18 ch": {
+    "patients": [
+      "chb01",
+      "chb02",
+      "chb03",
+      "chb04",
+      "chb05",
+      "chb06",
+      "chb07",
+      "chb08",
+      "chb09",
+      "chb10",
+      "chb11",
+      "chb12",
+      "chb13",
+      "chb14",
+      "chb15",
+      "chb16",
+      "chb17",
+      "chb18",
+      "chb19",
+      "chb20",
+      "chb21",
+      "chb22",
+      "chb23",
+      "chb24"
+    ],
+    "fixed": {
+      "detected": 176,
+      "seizures": 185,
+      "false_alarms": 142,
+      "hours": 383.7444444444444,
+      "sens_pct": 95.13513513513513,
+      "fa_per_h": 0.3700379303355822
+    },
+    "orig": {
+      "detected": 167,
+      "seizures": 185,
+      "false_alarms": 81,
+      "hours": 383.7444444444444,
+      "sens_pct": 90.27027027027027,
+      "fa_per_h": 0.2110779743463532
+    },
+    "nested": {
+      "detected": 169,
+      "seizures": 185,
+      "false_alarms": 80,
+      "hours": 383.7444444444444,
+      "sens_pct": 91.35135135135135,
+      "fa_per_h": 0.208472073428497
+    }
+  }
+}

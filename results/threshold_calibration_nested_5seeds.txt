@@ -1,0 +1,14 @@
+Nested vs original cross-fold calibration, seeds 0-4, 24 patients, 185 seizures, 383.7 h per seed
+source: threshold_calibration_nested_seed{0..4}.json (training/threshold_calibration_nested.py)
+SNN gate q1
+  orig    sens 91.6 +/- 0.8 %   FA/h 0.69 +/- 0.26   per seed: 91.4/1.12, 92.4/0.68, 91.9/0.67, 91.9/0.53, 90.3/0.45
+  nested  sens 92.1 +/- 0.6 %   FA/h 0.51 +/- 0.03   per seed: 91.9/0.52, 91.4/0.56, 93.0/0.49, 92.4/0.50, 91.9/0.50
+SNN gate q0
+  orig    sens 92.2 +/- 1.1 %   FA/h 0.90 +/- 0.39   per seed: 91.4/1.58, 94.1/0.85, 91.9/0.78, 92.4/0.64, 91.4/0.67
+  nested  sens 92.2 +/- 0.6 %   FA/h 0.61 +/- 0.03   per seed: 91.9/0.62, 91.4/0.62, 93.0/0.56, 92.4/0.60, 92.4/0.63
+SNN no gate
+  orig    sens 93.6 +/- 0.7 %   FA/h 2.19 +/- 0.74   per seed: 92.4/2.82, 94.1/2.95, 94.1/1.92, 93.5/2.12, 94.1/1.13
+  nested  sens 94.1 +/- 0.8 %   FA/h 1.54 +/- 0.16   per seed: 94.6/1.64, 93.5/1.75, 95.1/1.51, 93.5/1.42, 93.5/1.37
+CNN 18 ch
+  orig    sens 89.7 +/- 1.3 %   FA/h 0.25 +/- 0.06   per seed: 90.3/0.21, 88.6/0.33, 90.8/0.18, 88.1/0.29, 90.8/0.22
+  nested  sens 89.8 +/- 1.4 %   FA/h 0.26 +/- 0.06   per seed: 91.4/0.21, 88.6/0.33, 90.8/0.21, 88.1/0.30, 90.3/0.24

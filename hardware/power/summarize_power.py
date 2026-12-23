@@ -99,6 +99,16 @@ t24 = (cyc24 + ovh_g) / F_CLK
 out["gated_all24_approx"] = {"core_cycles_mean": cyc24, "overhead_cycles": ovh_g, "t_busy_per_window_s": t24,
                              "E_PL_dynamic_per_window_J": out["gated"]["P_dynamic_run_W"] * t24,
                              "E_PL_dynamic_per_window_J_upper": out["bypass"]["P_dynamic_run_W"] * t24}
+# Same scope for the bypassed design (round-2 review): all 24 board recordings, their measured mean core
+# cycles with the gate bypassed plus the per-window overhead of the bypass simulation, at the bypass power.
+res_b = sim_result("work_b1_n100")
+ovh_b = out["bypass"]["t_busy_per_window_s"] * F_CLK - cyc900
+cyc24_b = sum(r["cyc_mean_bypass"] * r["windows"] for r in rows) / wsum
+t24_b = (cyc24_b + ovh_b) / F_CLK
+out["bypass_all24_approx"] = {"core_cycles_mean": cyc24_b, "overhead_cycles": ovh_b, "t_busy_per_window_s": t24_b,
+                              "E_PL_dynamic_per_window_J": out["bypass"]["P_dynamic_run_W"] * t24_b}
+out["scopes"] = {"chb01_03": {"gated_core_cycles_mean": int(res_g["cyc_mean"]), "bypass_core_cycles_mean": cyc900},
+                 "note": "E_PL of gated/bypass entries is chb01_03; *_all24_approx entries use all 24 board recordings"}
 out["coscnn_reported"] = {"t_window_s": 1.04, "P_total_W": 1.762, "P_PS_W": 1.546, "P_PL_W": 0.071,
                           "E_chip_per_window_J": 1.82, "E_PL_dynamic_per_window_J": 0.071 * 1.04,
                           "source": "Liu et al., Neural Networks 174 (2024) 106267, Section 5.4"}
@@ -107,6 +117,7 @@ out["ratios"] = {"E_chip_coscnn_over_gated": c["E_chip_per_window_J"] / g["E_chi
                  "E_chip_coscnn_over_bypass": c["E_chip_per_window_J"] / out["bypass"]["E_chip_per_window_J_all24"],
                  "E_PL_dyn_bypass_over_gated": out["bypass"]["E_PL_dynamic_per_window_J"] / g["E_PL_dynamic_per_window_J"],
                  "E_PL_dyn_bypass_over_gated_all24": out["bypass"]["E_PL_dynamic_per_window_J"] / out["gated_all24_approx"]["E_PL_dynamic_per_window_J"],
+                 "E_PL_dyn_bypass_over_gated_all24_same_scope": out["bypass_all24_approx"]["E_PL_dynamic_per_window_J"] / out["gated_all24_approx"]["E_PL_dynamic_per_window_J"],
                  "E_PL_dyn_coscnn_over_gated_all24": c["E_PL_dynamic_per_window_J"] / out["gated_all24_approx"]["E_PL_dynamic_per_window_J_upper"],
                  "latency_coscnn_over_board_gated": c["t_window_s"] / g["t_board_per_window_s_all24"]}
 (REP / "core_power_summary.json").write_text(json.dumps(out, indent=2))

@@ -1,0 +1,52 @@
+{
+  "workload": "seed 0 board windows, 24 cases (23 subjects), 32,403 windows",
+  "dense_cycles_per_window": 119315,
+  "overhead_cycles": 130.00666666666666,
+  "gate_pass_fraction": 0.13646884547727062,
+  "P_run_W": {
+    "gated": 0.026903,
+    "bypass": 0.028697
+  },
+  "P_idle_W": {
+    "clock gate + BRAM enables (this design)": 0.0,
+    "no clock gate, BRAM enables kept": 0.006906,
+    "no clock gate, no BRAM enables (earlier design)": 0.016
+  },
+  "rows": {
+    "full design (gate, sparse, clock gate, BRAM enables)": {
+      "core_cycles_mean": 3663.5709347899888,
+      "core_cycles_max": 90132,
+      "E_PL_dyn_uJ": 1.020586182119884
+    },
+    "without activity gate": {
+      "core_cycles_mean": 27343.785637132365,
+      "core_cycles_max": 90132,
+      "E_PL_dyn_uJ": 7.884154177421209
+    },
+    "without sparse traversal (dense), gate kept": {
+      "core_cycles_mean": 16299.187390056477,
+      "core_cycles_max": 119315,
+      "E_PL_dyn_uJ": 4.714685818457841
+    },
+    "without gate and without sparse traversal": {
+      "core_cycles_mean": 119315.0,
+      "core_cycles_max": 119315,
+      "E_PL_dyn_uJ": 34.27713356313334
+    },
+    "full design, no clock gate, BRAM enables kept": {
+      "core_cycles_mean": 3663.5709347899888,
+      "core_cycles_max": 90132,
+      "E_PL_dyn_uJ": 27624.758601712958
+    },
+    "full design, no clock gate, no BRAM enables (earlier design)": {
+      "core_cycles_mean": 3663.5709347899888,
+      "core_cycles_max": 90132,
+      "E_PL_dyn_uJ": 64000.41361376592
+    }
+  },
+  "gated_cnn_estimate": {
+    "E_chip_per_window_J": 0.24837329876863254,
+    "basis": "CosCNN 1.82 J x gate pass fraction",
+    "E_chip_gated_snn_J": 0.0004709789171456227
+  }
+}

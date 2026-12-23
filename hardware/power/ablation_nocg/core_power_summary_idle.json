@@ -1,0 +1,7 @@
+{
+  "P_dynamic_W": 0.006906,
+  "P_static_W": 0.10294160000000001,
+  "confidence": "High",
+  "nets_matched": "100%   (11553/11561)",
+  "build": "snn_core CLOCK_GATING=0, BRAM read enables kept, idle 200,000 cycles"
+}

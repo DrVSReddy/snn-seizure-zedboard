@@ -1,0 +1,82 @@
+{
+  "idle_clock_stopped": {
+    "P_dynamic_W": 0.0,
+    "P_static_W": 0.1028402,
+    "confidence": "Low",
+    "nets_matched": "100%   (11525/11534)"
+  },
+  "gated": {
+    "sim_windows": 900,
+    "sim_mismatched_windows": 0,
+    "P_dynamic_run_W": 0.026903,
+    "P_static_W": 0.1032334,
+    "P_total_run_W": 0.1301364,
+    "confidence": "High",
+    "nets_matched": "100%   (11526/11534)",
+    "t_busy_per_window_s": 1.7270066666666666e-05,
+    "E_PL_dynamic_per_window_J": 4.646166035333333e-07,
+    "E_PL_static_per_window_J": 0.4129336,
+    "t_board_per_window_s_all24": 0.00027722531371456916,
+    "t_board_per_window_s_chb01_03": 0.0002496966149696615,
+    "P_PS7_W_vectorless": 1.529,
+    "P_device_static_board_W": 0.143,
+    "P_chip_W": 1.6989029999999998,
+    "E_chip_per_window_J_all24": 0.0004709789171456227
+  },
+  "bypass": {
+    "sim_windows": 100,
+    "sim_mismatched_windows": 0,
+    "P_dynamic_run_W": 0.028697,
+    "P_static_W": 0.1032594,
+    "P_total_run_W": 0.1319564,
+    "confidence": "High",
+    "nets_matched": "100%   (11526/11534)",
+    "t_busy_per_window_s": 0.0002156000666666667,
+    "E_PL_dynamic_per_window_J": 6.187075113133334e-06,
+    "E_PL_static_per_window_J": 0.4130376,
+    "t_board_per_window_s_all24": 0.000513559142828926,
+    "t_board_per_window_s_chb01_03": 0.0004477791014445768,
+    "P_PS7_W_vectorless": 1.529,
+    "P_device_static_board_W": 0.143,
+    "P_chip_W": 1.700697,
+    "E_chip_per_window_J_all24": 0.0008734084935317259
+  },
+  "gated_all24_approx": {
+    "core_cycles_mean": 3663.5709347899888,
+    "overhead_cycles": 130.00666666666666,
+    "t_busy_per_window_s": 3.793577601456655e-05,
+    "E_PL_dynamic_per_window_J": 1.020586182119884e-06,
+    "E_PL_dynamic_per_window_J_upper": 1.0886429642900163e-06
+  },
+  "bypass_all24_approx": {
+    "core_cycles_mean": 27343.785637132365,
+    "overhead_cycles": 130.72999999999956,
+    "t_busy_per_window_s": 0.00027474515637132367,
+    "E_PL_dynamic_per_window_J": 7.884361752387876e-06
+  },
+  "scopes": {
+    "chb01_03": {
+      "gated_core_cycles_mean": 1597,
+      "bypass_core_cycles_mean": 21429.27666666667
+    },
+    "note": "E_PL of gated/bypass entries is chb01_03; *_all24_approx entries use all 24 board recordings"
+  },
+  "coscnn_reported": {
+    "t_window_s": 1.04,
+    "P_total_W": 1.762,
+    "P_PS_W": 1.546,
+    "P_PL_W": 0.071,
+    "E_chip_per_window_J": 1.82,
+    "E_PL_dynamic_per_window_J": 0.07384,
+    "source": "Liu et al., Neural Networks 174 (2024) 106267, Section 5.4"
+  },
+  "ratios": {
+    "E_chip_coscnn_over_gated": 3864.2918690079528,
+    "E_chip_coscnn_over_bypass": 2083.790131969778,
+    "E_PL_dyn_bypass_over_gated": 13.316517459947923,
+    "E_PL_dyn_bypass_over_gated_all24": 6.062275995430403,
+    "E_PL_dyn_bypass_over_gated_all24_same_scope": 7.725326768593985,
+    "E_PL_dyn_coscnn_over_gated_all24": 67827.56369362702,
+    "latency_coscnn_over_board_gated": 3751.4611709332676
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "config": "delta 1.0, 6-bit QAT, gate q=1 (training ictal 1st percentile)",
+  "seeds": {
+    "0": {
+      "seizures": 185,
+      "alarm_possible": 181,
+      "duty_all": 0.14841184816283987,
+      "duty_nonictal": 0.14228303092741382,
+      "missed_by_gate": [
+        "chb06_13 fold4",
+        "chb14_06 fold2",
+        "chb16_14 fold2",
+        "chb18_30 fold1"
+      ]
+    },
+    "1": {
+      "seizures": 185,
+      "alarm_possible": 180,
+      "duty_all": 0.14774879115151865,
+      "duty_nonictal": 0.141652633514378,
+      "missed_by_gate": [
+        "chb06_13 fold4",
+        "chb06_18 fold5",
+        "chb14_06 fold2",
+        "chb16_14 fold2",
+        "chb18_30 fold1"
+      ]
+    },
+    "2": {
+      "seizures": 185,
+      "alarm_possible": 180,
+      "duty_all": 0.14693227553059038,
+      "duty_nonictal": 0.14078291856491196,
+      "missed_by_gate": [
+        "chb06_13 fold4",
+        "chb14_06 fold2",
+        "chb16_14 fold2",
+        "chb16_18 fold5",
+        "chb18_30 fold1"
+      ]
+    },
+    "3": {
+      "seizures": 185,
+      "alarm_possible": 182,
+      "duty_all": 0.14982772099487507,
+      "duty_nonictal": 0.14371893614599537,
+      "missed_by_gate": [
+        "chb14_06 fold2",
+        "chb16_14 fold2",
+        "chb18_30 fold1"
+      ]
+    },
+    "4": {
+      "seizures": 185,
+      "alarm_possible": 181,
+      "duty_all": 0.14826128499869706,
+      "duty_nonictal": 0.14220131274424253,
+      "missed_by_gate": [
+        "chb06_13 fold4",
+        "chb06_18 fold5",
+        "chb16_14 fold2",
+        "chb18_30 fold1"
+      ]
+    }
+  },
+  "alarm_possible_mean": 180.8,
+  "alarm_possible_min": 180,
+  "alarm_possible_max": 182,
+  "duty_all_mean": 0.1482363841677042,
+  "duty_all_sd": 0.0010609202195866502
+}

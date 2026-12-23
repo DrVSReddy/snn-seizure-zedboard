@@ -16,14 +16,20 @@ The board output matches the integer software model bit for bit.
 
 ## Main results
 
-Data: 24 CHB-MIT patients, 185 seizures and 383.7 h of test data. The protocol is patient-specific
-leave-one-record-out, with seizure-free test hours included. All thresholds come from the training
-data. Values are mean ± std over five training seeds.
+Data: CHB-MIT, 24 cases from 23 subjects (chb01 and chb21 are the same person), 185 seizures and
+383.7 h of test data per seed. The protocol is patient-specific leave-one-seizure-recording-out, with
+seizure-free test hours included. Detection thresholds come from a **nested** calibration: the
+calibration predictions for each test fold are made by models that excluded both test recordings
+(`training/train_nested_pairs.py`, `training/nested_primary.py`). Values are mean ± s.d. over five
+training seeds; the CNN is a reference trained under the same protocol.
 
-| | SNN, 6-bit (this design) | CNN reference (CosCNN) |
+| Nested calibration, 24 cases | Seizures detected | False alarms per hour |
 |---|---|---|
-| Seizures detected | 91.6 ± 0.8 % | 89.7 ± 1.3 % |
-| False alarms per hour | 0.69 ± 0.26 | 0.25 ± 0.06 |
+| Gated SNN (q = 1, floating point) | 92.1 ± 0.6 % | 0.51 ± 0.03 |
+| Gated SNN, 6-bit (deployed) | added when its nested run is complete | |
+| CNN reference | 89.8 ± 1.4 % | 0.26 ± 0.06 |
+
+All variants, the non-development cases and the subject-level bootstrap are in `results/nested_primary.txt`.
 
 Hardware results on the ZedBoard (Zynq-7020, 100 MHz):
 
@@ -32,9 +38,9 @@ Hardware results on the ZedBoard (Zynq-7020, 100 MHz):
 | Windows passed by the activity gate | 14.8 ± 0.1 % |
 | Board processing time per 4-s window | 0.28 ms (0.51 ms with the gate bypassed) |
 | On-chip energy per window (Vivado, simulated switching activity) | 0.47 mJ (0.87 mJ with the gate bypassed) |
-| CNN reference on the same device | 1.82 J per window |
+| CosCNN on the same device (published, energy reference only) | 1.82 J per window |
 | Resources | 5,363 LUTs; all weights in on-chip BRAM |
-| Board vs. software model | bit-exact on all 32,403 test windows (24 patients, one held-out recording each, 5 seeds) |
+| Board vs. software model | bit-exact on 162,015 windows: one held-out recording of each of the 24 cases, 5 seeds |
 | Whole-board power (12-V input, header J21) | 2.99 W idle, 3.08 W while processing |
 
 ![Per-patient results](figures/per_patient.png)
@@ -51,7 +57,9 @@ Hardware results on the ZedBoard (Zynq-7020, 100 MHz):
 | `hardware/power/` | Vivado power analysis with simulated switching activity (SAIF) |
 | `sw/snn_app/` | Bare-metal ARM program, with its source and the prebuilt `snn_app.elf` |
 | `figures/` | Main figures |
-| `results/` | Summary results (CNN baseline over 5 seeds, 6-bit SNN over 5 seeds, matched comparison) |
+| `results/` | Summary results: nested calibration of every variant, gate coverage, 6-bit five-seed results, matched comparison |
+| `analysis/` | Scripts that compute the paper's hardware numbers, tables and figures |
+| `artifacts/` | Reproduction package (see below) |
 
 ## How to run
 
@@ -91,7 +99,7 @@ python train_snn_qat.py  --patient chb01 --seed 0 --wbits 6 --delta 1.0 --hidden
 ```
 
 Add `--device cuda` to train on a GPU. Each run writes `config.json`, `folds.csv` and
-`summary.json` under `results/<run-name>/`. The paper reports seeds 0–4 for all 24 patients.
+`summary.json` under `results/<run-name>/`. The paper reports seeds 0–4 for all 24 cases.
 
 ### 4. RTL simulation (no EEG data needed)
 
@@ -119,6 +127,26 @@ sh hardware/board/run_board.sh snnq6_chb01_seed0_f0_chb01_03
 
 The script programs the FPGA, runs `sw/snn_app/snn_app.elf` on the ARM, reads the outputs back and
 reports the number of mismatches. A correct run reports 0.
+
+## Reproduction package
+
+Everything needed to audit the reported results without retraining:
+
+| File | Contents |
+|---|---|
+| `artifacts/fold_membership.json` | Every fold of every case: held-out recording, training and test recordings; subject of each case; the six development cases; seizure times |
+| `artifacts/outer_runs_snn_cnn.zip` | Reported floating-point SNN (`snnm_*`) and CNN (`cnnp_*`) runs, seeds 0–4: `config.json` (all settings, seeds, package versions, script and data hashes), `folds.csv` (per-fold results and gate thresholds), per-window outputs |
+| `artifacts/outer_runs_snn6bit.zip` | Deployed 6-bit runs (`snnq6_*`), seeds 0–4: the same files plus the quantized weights of every fold |
+| `artifacts/nested_*.zip` | Nested-calibration predictions: for every pair of folds, the outputs of the model that excluded both test recordings |
+| `results/` | Calibration results and thresholds (`threshold_calibration_nested_seed*.json`, `nested_primary.json`), gate coverage, matched comparison |
+| `hardware/power/saif/` | Switching-activity files (SAIF) of all power runs: this design (gated, bypassed, idle), the build without clock gate, and the earlier build without clock gate and BRAM enables |
+| `hardware/power/reports/` | Vivado power, utilization and timing reports; `core_power_summary.json` and `ablation_estimates.json` |
+| `hardware/board/runs/` | Board results of all five seeds and the whole-board power measurement |
+
+To rerun the analyses, unzip the archives into `results_labgpu/results/` and run, for example,
+`python training/nested_primary.py`, `python training/gate_coverage_q6.py` and
+`python hardware/power/ablation_estimates.py`. The per-window outputs are derived from the CHB-MIT
+database (Open Data Commons Attribution License v1.0); cite Shoeb (2009) and Goldberger et al. (2000) when using them.
 
 ## License
 
