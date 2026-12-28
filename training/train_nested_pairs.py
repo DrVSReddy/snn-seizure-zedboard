@@ -45,6 +45,8 @@ def main():
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--max-pairs", type=int, default=None, help="smoke tests only")
     ap.add_argument("--run-name", default=None)
+    ap.add_argument("--pair-start", type=int, default=0, help="run only pairs[start:stop], to split one patient across PCs")
+    ap.add_argument("--pair-stop", type=int, default=None)
     args = ap.parse_args()
     # optimizer settings identical to the outer-fold runs of each model
     args.lr, args.batch = (1e-3, 64) if args.model == "cnn" else (2e-3, 128)
@@ -59,9 +61,9 @@ def main():
     win, n_ch = int(fs * window_s), len(meta["channels"])
     index = {k: r for k, r in load_index().items() if r["patient"] == args.patient}
     folds = list(leave_one_seizure_recording_out(index, args.patient))
-    pairs = list(itertools.combinations(range(len(folds)), 2))
-    if args.max_pairs:
-        pairs = pairs[: args.max_pairs]
+    all_pairs = list(itertools.combinations(range(len(folds)), 2))
+    pairs = all_pairs[: args.max_pairs] if args.max_pairs else all_pairs
+    pairs = pairs[args.pair_start: args.pair_stop]  # each pair has its own seed, so the split does not change results
 
     name = args.run_name or f"nested_{args.model}_{args.patient}_seed{args.seed}"
     out = tb.ROOT / "results" / name / "pairs"
@@ -115,7 +117,9 @@ def main():
                                 p=p, y=rec["y"], t_start=rec["t_start"], **extra)
         done.write_text(f"{time.time() - t0:.1f}s")
         print(f"{args.patient} pair ({a},{b}) of {len(folds)} folds: {time.time() - t0:.0f}s", flush=True)
-    (out.parent / "summary.json").write_text(json.dumps({"patient": args.patient, "pairs": len(pairs)}))
+    full = all_pairs[: args.max_pairs] if args.max_pairs else all_pairs
+    if all((out / f"pair{a:02d}_{b:02d}.done").exists() for a, b in full):
+        (out.parent / "summary.json").write_text(json.dumps({"patient": args.patient, "pairs": len(full)}))
 
 
 if __name__ == "__main__":

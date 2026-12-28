@@ -1,0 +1,5661 @@
+{
+  "chb01_01": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_02": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_03": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_03.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2996,
+        3036
+      ]
+    ]
+  },
+  "chb01_04": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_04.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1467,
+        1494
+      ]
+    ]
+  },
+  "chb01_05": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_06": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_07": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_08": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_09": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_10": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_11": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_12": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_13": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_14": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_15": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_15.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1732,
+        1772
+      ]
+    ]
+  },
+  "chb01_16": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_16.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1015,
+        1066
+      ]
+    ]
+  },
+  "chb01_17": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_18": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_18.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1720,
+        1810
+      ]
+    ]
+  },
+  "chb01_19": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_20": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_21": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_21.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        327,
+        420
+      ]
+    ]
+  },
+  "chb01_22": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_23": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_24": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_25": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_26": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_26.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1862,
+        1963
+      ]
+    ]
+  },
+  "chb01_27": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_29": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_30": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_31": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_32": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_33": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_34": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_36": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_36.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_37": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_38": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_38.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_39": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_40": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_40.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_41": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_41.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_42": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_42.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_43": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_43.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb01_46": {
+    "patient": "chb01",
+    "subject": "chb01",
+    "file": "chb01\\chb01_46.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_01": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_02": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_03": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_04": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_05": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_06": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_07": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_08": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_09": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_10": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_11": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_12": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_13": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_14": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_15": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_16+": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_16+.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2972,
+        3053
+      ]
+    ]
+  },
+  "chb02_16": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_16.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        130,
+        212
+      ]
+    ]
+  },
+  "chb02_17": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_18": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_19": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_19.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3369,
+        3378
+      ]
+    ]
+  },
+  "chb02_20": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_21": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_22": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_23": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_24": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_25": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_26": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_27": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_28": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_29": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_30": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_31": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_32": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_33": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_34": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb02_35": {
+    "patient": "chb02",
+    "subject": "chb02",
+    "file": "chb02\\chb02_35.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_01": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_01.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        362,
+        414
+      ]
+    ]
+  },
+  "chb03_02": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_02.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        731,
+        796
+      ]
+    ]
+  },
+  "chb03_03": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_03.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        432,
+        501
+      ]
+    ]
+  },
+  "chb03_04": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_04.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2162,
+        2214
+      ]
+    ]
+  },
+  "chb03_05": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_06": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_07": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_08": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_09": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_10": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_11": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_12": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_13": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_14": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_15": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_16": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_17": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_18": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_19": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_20": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_21": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_22": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_23": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_24": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_25": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_26": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_27": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_28": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_29": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_30": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_31": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_32": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_33": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_34": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_34.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1982,
+        2029
+      ]
+    ]
+  },
+  "chb03_35": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_35.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2592,
+        2656
+      ]
+    ]
+  },
+  "chb03_36": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_36.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1725,
+        1778
+      ]
+    ]
+  },
+  "chb03_37": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb03_38": {
+    "patient": "chb03",
+    "subject": "chb03",
+    "file": "chb03\\chb03_38.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_01": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_02": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_03": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_04": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_05": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_05.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        7804,
+        7853
+      ]
+    ]
+  },
+  "chb04_06": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_07": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_08": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_08.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        6446,
+        6557
+      ]
+    ]
+  },
+  "chb04_09": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_10": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_11": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_12": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_13": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_14": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_15": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_16": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_17": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_18": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_19": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_21": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_22": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_23": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_24": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_25": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_26": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_27": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_28": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_28.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        1679,
+        1781
+      ],
+      [
+        3782,
+        3898
+      ]
+    ]
+  },
+  "chb04_29": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_30": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_31": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_32": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_33": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_34": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_35": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_35.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_36": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_36.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_37": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_38": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_38.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_39": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_40": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_40.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_41": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_41.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_42": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_42.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb04_43": {
+    "patient": "chb04",
+    "subject": "chb04",
+    "file": "chb04\\chb04_43.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_01": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_02": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_03": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_04": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_05": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_06": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        417,
+        532
+      ]
+    ]
+  },
+  "chb05_07": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_08": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_09": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_10": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_11": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_12": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_13": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_13.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1086,
+        1196
+      ]
+    ]
+  },
+  "chb05_14": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_15": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_16": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_16.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2317,
+        2413
+      ]
+    ]
+  },
+  "chb05_17": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_17.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2451,
+        2571
+      ]
+    ]
+  },
+  "chb05_18": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_19": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_20": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_21": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_22": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_22.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2348,
+        2465
+      ]
+    ]
+  },
+  "chb05_23": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_24": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_25": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_26": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_27": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_28": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_29": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_30": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_31": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_32": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_33": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_34": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_35": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_35.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_36": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_36.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_37": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_38": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_38.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb05_39": {
+    "patient": "chb05",
+    "subject": "chb05",
+    "file": "chb05\\chb05_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_01": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_01.npz",
+    "n_seizures": 3,
+    "seizures_s": [
+      [
+        1724,
+        1738
+      ],
+      [
+        7461,
+        7476
+      ],
+      [
+        13525,
+        13540
+      ]
+    ]
+  },
+  "chb06_02": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_03": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_04": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_04.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        327,
+        347
+      ],
+      [
+        6211,
+        6231
+      ]
+    ]
+  },
+  "chb06_05": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_06": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_07": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_08": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_09": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_09.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        12500,
+        12516
+      ]
+    ]
+  },
+  "chb06_10": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_10.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        10833,
+        10845
+      ]
+    ]
+  },
+  "chb06_12": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_13": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_13.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        506,
+        519
+      ]
+    ]
+  },
+  "chb06_14": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_15": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_16": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_17": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb06_18": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_18.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        7799,
+        7811
+      ]
+    ]
+  },
+  "chb06_24": {
+    "patient": "chb06",
+    "subject": "chb06",
+    "file": "chb06\\chb06_24.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        9387,
+        9403
+      ]
+    ]
+  },
+  "chb07_01": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_02": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_03": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_04": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_05": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_06": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_07": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_08": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_09": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_10": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_11": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_12": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_12.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        4920,
+        5006
+      ]
+    ]
+  },
+  "chb07_13": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_13.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3285,
+        3381
+      ]
+    ]
+  },
+  "chb07_14": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_15": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_16": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_17": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_18": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb07_19": {
+    "patient": "chb07",
+    "subject": "chb07",
+    "file": "chb07\\chb07_19.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        13688,
+        13831
+      ]
+    ]
+  },
+  "chb08_02": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_02.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2670,
+        2841
+      ]
+    ]
+  },
+  "chb08_03": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_04": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_05": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_05.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2856,
+        3046
+      ]
+    ]
+  },
+  "chb08_10": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_11": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_11.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2988,
+        3122
+      ]
+    ]
+  },
+  "chb08_12": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_13": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_13.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2417,
+        2577
+      ]
+    ]
+  },
+  "chb08_14": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_15": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_16": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_17": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_18": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_19": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_20": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_21": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_21.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2083,
+        2347
+      ]
+    ]
+  },
+  "chb08_22": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_23": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_24": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb08_29": {
+    "patient": "chb08",
+    "subject": "chb08",
+    "file": "chb08\\chb08_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_01": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_02": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_03": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_04": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_05": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_06": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        12231,
+        12295
+      ]
+    ]
+  },
+  "chb09_07": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_08": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_08.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        2951,
+        3030
+      ],
+      [
+        9196,
+        9267
+      ]
+    ]
+  },
+  "chb09_09": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_10": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_11": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_12": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_13": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_14": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_15": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_16": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_17": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_18": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb09_19": {
+    "patient": "chb09",
+    "subject": "chb09",
+    "file": "chb09\\chb09_19.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        5299,
+        5361
+      ]
+    ]
+  },
+  "chb10_01": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_02": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_03": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_04": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_05": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_06": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_07": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_08": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_12": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_12.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        6313,
+        6348
+      ]
+    ]
+  },
+  "chb10_13": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_14": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_15": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_16": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_17": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_18": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_19": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_20": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_20.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        6888,
+        6958
+      ]
+    ]
+  },
+  "chb10_21": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_22": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_27": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_27.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2382,
+        2447
+      ]
+    ]
+  },
+  "chb10_28": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb10_30": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_30.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3021,
+        3079
+      ]
+    ]
+  },
+  "chb10_31": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_31.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3801,
+        3877
+      ]
+    ]
+  },
+  "chb10_38": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_38.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        4618,
+        4707
+      ]
+    ]
+  },
+  "chb10_89": {
+    "patient": "chb10",
+    "subject": "chb10",
+    "file": "chb10\\chb10_89.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1383,
+        1437
+      ]
+    ]
+  },
+  "chb11_01": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_02": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_03": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_04": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_05": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_06": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_07": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_08": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_09": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_10": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_11": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_12": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_13": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_14": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_15": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_16": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_17": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_18": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_19": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_24": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_25": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_26": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_27": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_53": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_53.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_54": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_54.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_55": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_55.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_56": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_56.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_58": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_58.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_60": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_60.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_61": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_61.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_62": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_62.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_63": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_63.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb11_82": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_82.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        298,
+        320
+      ]
+    ]
+  },
+  "chb11_92": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_92.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2695,
+        2727
+      ]
+    ]
+  },
+  "chb11_99": {
+    "patient": "chb11",
+    "subject": "chb11",
+    "file": "chb11\\chb11_99.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1454,
+        2206
+      ]
+    ]
+  },
+  "chb12_06": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_06.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        1665,
+        1726
+      ],
+      [
+        3415,
+        3447
+      ]
+    ]
+  },
+  "chb12_08": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_08.npz",
+    "n_seizures": 4,
+    "seizures_s": [
+      [
+        1426,
+        1439
+      ],
+      [
+        1591,
+        1614
+      ],
+      [
+        1957,
+        1977
+      ],
+      [
+        2798,
+        2824
+      ]
+    ]
+  },
+  "chb12_09": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_09.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        3082,
+        3114
+      ],
+      [
+        3503,
+        3535
+      ]
+    ]
+  },
+  "chb12_10": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_10.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        593,
+        625
+      ],
+      [
+        811,
+        856
+      ]
+    ]
+  },
+  "chb12_11": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_11.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1085,
+        1122
+      ]
+    ]
+  },
+  "chb12_19": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_20": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_21": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_23": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_23.npz",
+    "n_seizures": 3,
+    "seizures_s": [
+      [
+        253,
+        333
+      ],
+      [
+        425,
+        522
+      ],
+      [
+        630,
+        670
+      ]
+    ]
+  },
+  "chb12_24": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_32": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_33": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_33.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        2185,
+        2206
+      ],
+      [
+        2427,
+        2450
+      ]
+    ]
+  },
+  "chb12_34": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_35": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_35.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_36": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_36.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        653,
+        680
+      ]
+    ]
+  },
+  "chb12_37": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_38": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_38.npz",
+    "n_seizures": 5,
+    "seizures_s": [
+      [
+        1548,
+        1573
+      ],
+      [
+        2798,
+        2821
+      ],
+      [
+        2966,
+        3009
+      ],
+      [
+        3146,
+        3201
+      ],
+      [
+        3364,
+        3410
+      ]
+    ]
+  },
+  "chb12_39": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_40": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_40.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_41": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_41.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb12_42": {
+    "patient": "chb12",
+    "subject": "chb12",
+    "file": "chb12\\chb12_42.npz",
+    "n_seizures": 5,
+    "seizures_s": [
+      [
+        699,
+        750
+      ],
+      [
+        945,
+        973
+      ],
+      [
+        1170,
+        1199
+      ],
+      [
+        1676,
+        1701
+      ],
+      [
+        2213,
+        2236
+      ]
+    ]
+  },
+  "chb13_02": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_03": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_04": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_05": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_06": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_07": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_08": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_09": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_10": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_11": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_12": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_13": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_14": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_15": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_16": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_18": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_19": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_19.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2077,
+        2121
+      ]
+    ]
+  },
+  "chb13_21": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_21.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        934,
+        1004
+      ]
+    ]
+  },
+  "chb13_22": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_24": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_30": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_36": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_36.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_37": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_38": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_38.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_39": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_40": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_40.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        142,
+        173
+      ],
+      [
+        530,
+        594
+      ]
+    ]
+  },
+  "chb13_47": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_47.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_55": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_55.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        458,
+        478
+      ],
+      [
+        2436,
+        2454
+      ]
+    ]
+  },
+  "chb13_56": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_56.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb13_58": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_58.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2474,
+        2491
+      ]
+    ]
+  },
+  "chb13_59": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_59.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3339,
+        3401
+      ]
+    ]
+  },
+  "chb13_60": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_60.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        638,
+        660
+      ]
+    ]
+  },
+  "chb13_62": {
+    "patient": "chb13",
+    "subject": "chb13",
+    "file": "chb13\\chb13_62.npz",
+    "n_seizures": 3,
+    "seizures_s": [
+      [
+        851,
+        916
+      ],
+      [
+        1626,
+        1691
+      ],
+      [
+        2664,
+        2721
+      ]
+    ]
+  },
+  "chb14_01": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_02": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_03": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_03.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1986,
+        2000
+      ]
+    ]
+  },
+  "chb14_04": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_04.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        1372,
+        1392
+      ],
+      [
+        2817,
+        2839
+      ]
+    ]
+  },
+  "chb14_06": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1911,
+        1925
+      ]
+    ]
+  },
+  "chb14_07": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_11": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_11.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1838,
+        1879
+      ]
+    ]
+  },
+  "chb14_12": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_13": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_14": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_16": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_17": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_17.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3239,
+        3259
+      ]
+    ]
+  },
+  "chb14_18": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_18.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1039,
+        1061
+      ]
+    ]
+  },
+  "chb14_19": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_20": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_22": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_24": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_25": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_26": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_27": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_27.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2833,
+        2849
+      ]
+    ]
+  },
+  "chb14_29": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_30": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_32": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_37": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_39": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_39.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb14_42": {
+    "patient": "chb14",
+    "subject": "chb14",
+    "file": "chb14\\chb14_42.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_01": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_02": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_03": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_04": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_05": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_06": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        272,
+        397
+      ]
+    ]
+  },
+  "chb15_07": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_08": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_09": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_10": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_10.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1082,
+        1113
+      ]
+    ]
+  },
+  "chb15_11": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_12": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_13": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_14": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_15": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_15.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1591,
+        1748
+      ]
+    ]
+  },
+  "chb15_16": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_17": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_17.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1925,
+        1960
+      ]
+    ]
+  },
+  "chb15_19": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_20": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_20.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        607,
+        662
+      ]
+    ]
+  },
+  "chb15_22": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_22.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        760,
+        965
+      ]
+    ]
+  },
+  "chb15_26": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_28": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_28.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        876,
+        1066
+      ]
+    ]
+  },
+  "chb15_29": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_30": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_31": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_31.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1751,
+        1871
+      ]
+    ]
+  },
+  "chb15_32": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_33": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_35": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_35.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_37": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_37.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_40": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_40.npz",
+    "n_seizures": 3,
+    "seizures_s": [
+      [
+        834,
+        894
+      ],
+      [
+        2378,
+        2497
+      ],
+      [
+        3362,
+        3425
+      ]
+    ]
+  },
+  "chb15_45": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_45.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_46": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_46.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3322,
+        3429
+      ]
+    ]
+  },
+  "chb15_49": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_49.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1108,
+        1248
+      ]
+    ]
+  },
+  "chb15_50": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_50.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_51": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_51.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_52": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_52.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        778,
+        849
+      ]
+    ]
+  },
+  "chb15_54": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_54.npz",
+    "n_seizures": 5,
+    "seizures_s": [
+      [
+        263,
+        318
+      ],
+      [
+        843,
+        1020
+      ],
+      [
+        1524,
+        1595
+      ],
+      [
+        2179,
+        2250
+      ],
+      [
+        3428,
+        3460
+      ]
+    ]
+  },
+  "chb15_61": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_61.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb15_62": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_62.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        751,
+        859
+      ]
+    ]
+  },
+  "chb15_63": {
+    "patient": "chb15",
+    "subject": "chb15",
+    "file": "chb15\\chb15_63.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_01": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_02": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_03": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_04": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_05": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_06": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_07": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_08": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_09": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_10": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_10.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2290,
+        2299
+      ]
+    ]
+  },
+  "chb16_11": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_11.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1120,
+        1129
+      ]
+    ]
+  },
+  "chb16_12": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_13": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_14": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_14.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1854,
+        1868
+      ]
+    ]
+  },
+  "chb16_15": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb16_16": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_16.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1214,
+        1220
+      ]
+    ]
+  },
+  "chb16_17": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_17.npz",
+    "n_seizures": 4,
+    "seizures_s": [
+      [
+        227,
+        236
+      ],
+      [
+        1694,
+        1700
+      ],
+      [
+        2162,
+        2170
+      ],
+      [
+        3290,
+        3298
+      ]
+    ]
+  },
+  "chb16_18": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_18.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        627,
+        635
+      ],
+      [
+        1909,
+        1916
+      ]
+    ]
+  },
+  "chb16_19": {
+    "patient": "chb16",
+    "subject": "chb16",
+    "file": "chb16\\chb16_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17a_03": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17a_03.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2282,
+        2372
+      ]
+    ]
+  },
+  "chb17a_04": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17a_04.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3025,
+        3140
+      ]
+    ]
+  },
+  "chb17a_05": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17a_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17a_06": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17a_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17a_08": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17a_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_57": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_57.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_58": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_58.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_59": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_59.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_60": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_60.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_63": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_63.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3136,
+        3224
+      ]
+    ]
+  },
+  "chb17b_67": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_67.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_68": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_68.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17b_69": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17b_69.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_02": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_03": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_04": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_05": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_06": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_07": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_08": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb17c_13": {
+    "patient": "chb17",
+    "subject": "chb17",
+    "file": "chb17\\chb17c_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_01": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_02": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_03": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_04": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_05": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_06": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_07": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_08": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_09": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_10": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_11": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_12": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_13": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_14": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_15": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_16": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_17": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_18": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_19": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_20": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_21": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_22": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_23": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_24": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_25": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_26": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_27": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_28": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_29": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_29.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3477,
+        3527
+      ]
+    ]
+  },
+  "chb18_30": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_30.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        541,
+        571
+      ]
+    ]
+  },
+  "chb18_31": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_31.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2087,
+        2155
+      ]
+    ]
+  },
+  "chb18_32": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_32.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1908,
+        1963
+      ]
+    ]
+  },
+  "chb18_33": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_34": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb18_35": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_35.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2196,
+        2264
+      ]
+    ]
+  },
+  "chb18_36": {
+    "patient": "chb18",
+    "subject": "chb18",
+    "file": "chb18\\chb18_36.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        463,
+        509
+      ]
+    ]
+  },
+  "chb19_01": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_02": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_03": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_04": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_05": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_06": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_07": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_08": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_09": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_10": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_11": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_12": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_13": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_14": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_15": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_16": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_17": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_18": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_19": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_20": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_21": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_22": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_23": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_24": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_25": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_26": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_27": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb19_28": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_28.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        299,
+        377
+      ]
+    ]
+  },
+  "chb19_29": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_29.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2964,
+        3041
+      ]
+    ]
+  },
+  "chb19_30": {
+    "patient": "chb19",
+    "subject": "chb19",
+    "file": "chb19\\chb19_30.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3159,
+        3240
+      ]
+    ]
+  },
+  "chb20_01": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_02": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_03": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_04": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_05": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_06": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_07": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_08": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_11": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_12": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_12.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        94,
+        123
+      ]
+    ]
+  },
+  "chb20_13": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_13.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        1440,
+        1470
+      ],
+      [
+        2498,
+        2537
+      ]
+    ]
+  },
+  "chb20_14": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_14.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1971,
+        2009
+      ]
+    ]
+  },
+  "chb20_15": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_15.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        390,
+        425
+      ],
+      [
+        1689,
+        1738
+      ]
+    ]
+  },
+  "chb20_16": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_16.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2226,
+        2261
+      ]
+    ]
+  },
+  "chb20_17": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_21": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_22": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_23": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_25": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_26": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_27": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_28": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_29": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_30": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_31": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_34": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_34.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_59": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_59.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_60": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_60.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb20_68": {
+    "patient": "chb20",
+    "subject": "chb20",
+    "file": "chb20\\chb20_68.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1393,
+        1432
+      ]
+    ]
+  },
+  "chb21_01": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_02": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_03": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_04": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_05": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_06": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_07": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_08": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_09": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_10": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_11": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_12": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_13": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_13.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_14": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_14.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_15": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_16": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_17": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_18": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_19": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_19.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1288,
+        1344
+      ]
+    ]
+  },
+  "chb21_20": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_20.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2627,
+        2677
+      ]
+    ]
+  },
+  "chb21_21": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_21.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2003,
+        2084
+      ]
+    ]
+  },
+  "chb21_22": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_22.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2553,
+        2565
+      ]
+    ]
+  },
+  "chb21_23": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_24": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_25": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_25.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_26": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_27": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_28": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_29": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_30": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_31": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_31.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_32": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_32.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb21_33": {
+    "patient": "chb21",
+    "subject": "chb01",
+    "file": "chb21\\chb21_33.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_01": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_01.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_02": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_03": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_03.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_04": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_04.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_05": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_06": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_06.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_07": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_08": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_09": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_09.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_10": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_11": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_11.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_15": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_15.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_16": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_17": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_18": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_19": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_20": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_20.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3367,
+        3425
+      ]
+    ]
+  },
+  "chb22_21": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_21.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_22": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_23": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_23.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_24": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_24.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_25": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_25.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3139,
+        3213
+      ]
+    ]
+  },
+  "chb22_26": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_26.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_27": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_27.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_28": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_28.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_29": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_29.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_30": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_30.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_38": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_38.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1263,
+        1335
+      ]
+    ]
+  },
+  "chb22_51": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_51.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_54": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_54.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb22_77": {
+    "patient": "chb22",
+    "subject": "chb22",
+    "file": "chb22\\chb22_77.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_06": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3962,
+        4075
+      ]
+    ]
+  },
+  "chb23_07": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_07.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_08": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_08.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        325,
+        345
+      ],
+      [
+        5104,
+        5151
+      ]
+    ]
+  },
+  "chb23_09": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_09.npz",
+    "n_seizures": 4,
+    "seizures_s": [
+      [
+        2589,
+        2660
+      ],
+      [
+        6885,
+        6947
+      ],
+      [
+        8505,
+        8532
+      ],
+      [
+        9580,
+        9664
+      ]
+    ]
+  },
+  "chb23_10": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_16": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_17": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_17.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_19": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb23_20": {
+    "patient": "chb23",
+    "subject": "chb23",
+    "file": "chb23\\chb23_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_01": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_01.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        480,
+        505
+      ],
+      [
+        2451,
+        2476
+      ]
+    ]
+  },
+  "chb24_02": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_02.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_03": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_03.npz",
+    "n_seizures": 2,
+    "seizures_s": [
+      [
+        231,
+        260
+      ],
+      [
+        2883,
+        2908
+      ]
+    ]
+  },
+  "chb24_04": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_04.npz",
+    "n_seizures": 3,
+    "seizures_s": [
+      [
+        1088,
+        1120
+      ],
+      [
+        1411,
+        1438
+      ],
+      [
+        1745,
+        1764
+      ]
+    ]
+  },
+  "chb24_05": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_05.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_06": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_06.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1229,
+        1253
+      ]
+    ]
+  },
+  "chb24_07": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_07.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        38,
+        60
+      ]
+    ]
+  },
+  "chb24_08": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_08.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_09": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_09.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1745,
+        1764
+      ]
+    ]
+  },
+  "chb24_10": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_10.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_11": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_11.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3527,
+        3597
+      ]
+    ]
+  },
+  "chb24_12": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_12.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_13": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_13.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3288,
+        3304
+      ]
+    ]
+  },
+  "chb24_14": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_14.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        1939,
+        1966
+      ]
+    ]
+  },
+  "chb24_15": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_15.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3552,
+        3569
+      ]
+    ]
+  },
+  "chb24_16": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_16.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_17": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_17.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        3515,
+        3581
+      ]
+    ]
+  },
+  "chb24_18": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_18.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_19": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_19.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_20": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_20.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  },
+  "chb24_21": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_21.npz",
+    "n_seizures": 1,
+    "seizures_s": [
+      [
+        2804,
+        2872
+      ]
+    ]
+  },
+  "chb24_22": {
+    "patient": "chb24",
+    "subject": "chb24",
+    "file": "chb24\\chb24_22.npz",
+    "n_seizures": 0,
+    "seizures_s": []
+  }
+}

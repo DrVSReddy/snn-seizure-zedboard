@@ -124,8 +124,9 @@ def main():
                 f"{np.mean(fah):.2f} +/- {np.std(fah, ddof=1):.2f} FA/h   ({n_sz} seizures, {hrs:.1f} h)")
 
     # subject-level paired bootstrap on nested-calibrated counts (chb01 + chb21 grouped)
-    rng = np.random.default_rng(0)
     subjects = sorted(set(SUBJECT.values()))
+    # one fixed set of resamples (seed 0) shared by every comparison, so each result does not depend on the others
+    idx = np.random.default_rng(0).integers(0, len(subjects), size=(10000, len(subjects)))
     res["bootstrap"] = {}
     for a, b in (("SNN 6-bit gate q1", "CNN"), ("SNN gate q1", "CNN")):
         if a not in counts or b not in counts:
@@ -136,7 +137,6 @@ def main():
             for pt in tc.PATIENTS:
                 m[subjects.index(SUBJECT[pt])] += np.mean([counts[nm][(pt, s)] for s in SEEDS], axis=0)
             per[nm] = m
-        idx = rng.integers(0, len(subjects), size=(10000, len(subjects)))
         A, B = per[a][idx].sum(axis=1), per[b][idx].sum(axis=1)
         ds = 100 * A[:, 0] / A[:, 1] - 100 * B[:, 0] / B[:, 1]
         dfa = A[:, 2] / A[:, 3] - B[:, 2] / B[:, 3]

@@ -1,0 +1,4 @@
+floating point  seed 0, threshold 0.5: detected 177/185 (95.7%), 1002 false alarms in 383.7 h = 2.61 FA/h
+8-bit           seed 0, threshold 0.5: detected 177/185 (95.7%), 906 false alarms in 383.7 h = 2.36 FA/h
+6-bit           seed 0, threshold 0.5: detected 177/185 (95.7%), 925 false alarms in 383.7 h = 2.41 FA/h
+4-bit           seed 0, threshold 0.5: detected 178/185 (96.2%), 966 false alarms in 383.7 h = 2.52 FA/h

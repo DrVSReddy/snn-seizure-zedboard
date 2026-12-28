@@ -26,10 +26,12 @@ training seeds; the CNN is a reference trained under the same protocol.
 | Nested calibration, 24 cases | Seizures detected | False alarms per hour |
 |---|---|---|
 | Gated SNN (q = 1, floating point) | 92.1 ± 0.6 % | 0.51 ± 0.03 |
-| Gated SNN, 6-bit (deployed) | added when its nested run is complete | |
+| Gated SNN, 6-bit (deployed) | 92.4 ± 0.5 % | 0.49 ± 0.03 |
 | CNN reference | 89.8 ± 1.4 % | 0.26 ± 0.06 |
 
-All variants, the non-development cases and the subject-level bootstrap are in `results/nested_primary.txt`.
+All variants, the 18 non-development cases, the strictly subject-disjoint 17 cases (chb21 also excluded, because it is
+the same subject as the development case chb01) and the subject-level bootstrap (23 subjects) are in
+`results/nested_primary.txt`; per-fold thresholds and counts are in `results/nested_thresholds.csv`.
 
 Hardware results on the ZedBoard (Zynq-7020, 100 MHz):
 
@@ -137,15 +139,19 @@ Everything needed to audit the reported results without retraining:
 | `artifacts/fold_membership.json` | Every fold of every case: held-out recording, training and test recordings; subject of each case; the six development cases; seizure times |
 | `artifacts/outer_runs_snn_cnn.zip` | Reported floating-point SNN (`snnm_*`) and CNN (`cnnp_*`) runs, seeds 0–4: `config.json` (all settings, seeds, package versions, script and data hashes), `folds.csv` (per-fold results and gate thresholds), per-window outputs |
 | `artifacts/outer_runs_snn6bit.zip` | Deployed 6-bit runs (`snnq6_*`), seeds 0–4: the same files plus the quantized weights of every fold |
-| `artifacts/nested_*.zip` | Nested-calibration predictions: for every pair of folds, the outputs of the model that excluded both test recordings |
-| `results/` | Calibration results and thresholds (`threshold_calibration_nested_seed*.json`, `nested_primary.json`), gate coverage, matched comparison |
-| `hardware/power/saif/` | Switching-activity files (SAIF) of all power runs: this design (gated, bypassed, idle), the build without clock gate, and the earlier build without clock gate and BRAM enables |
+| `artifacts/nested_*.zip` | Nested-calibration predictions of the floating-point SNN, the 6-bit SNN (`nested_snn6bit_*`, `nested_snnq6_*` runs) and the CNN: for every pair of folds, the outputs of the model that excluded both test recordings |
+| `artifacts/chbmit_index.json`, `chbmit_meta.json` | Recording index (seizure times per recording) and preprocessing settings used by the analysis scripts; no EEG samples |
+| `results/` | Nested results of every variant (`nested_primary.txt/.json`, `nested_details.txt/.json`), per-fold nested thresholds (`nested_thresholds.csv`), per-case results (`per_patient_nested.csv`), bit widths at the fixed threshold (`bitwidth_fixed.txt`), gate coverage, matched comparison |
+| `hardware/power/saif/` | Switching-activity files (SAIF) of all power runs: this design (gated, bypassed, idle), the build without clock gate, and the build without clock gate and BRAM enables |
 | `hardware/power/reports/` | Vivado power, utilization and timing reports; `core_power_summary.json` and `ablation_estimates.json` |
 | `hardware/board/runs/` | Board results of all five seeds and the whole-board power measurement |
 
-To rerun the analyses, unzip the archives into `results_labgpu/results/` and run, for example,
-`python training/nested_primary.py`, `python training/gate_coverage_q6.py` and
-`python hardware/power/ablation_estimates.py`. The per-window outputs are derived from the CHB-MIT
+To rerun the analyses without the EEG data, unzip all archives into `results_labgpu/results/`, copy
+`artifacts/chbmit_index.json` and `artifacts/chbmit_meta.json` to `data/processed/index.json` and
+`data/processed/meta.json`, and run `python training/nested_primary.py` (reproduces `results/nested_primary.txt`
+exactly, including the 6-bit results and the paired bootstrap), `python training/nested_thresholds.py`,
+`python training/gate_coverage_q6.py` and `python hardware/power/ablation_estimates.py`. The dense-traversal and
+gated-CosCNN rows of `ablation_estimates.json` are modeled estimates, not routed implementations. The per-window outputs are derived from the CHB-MIT
 database (Open Data Commons Attribution License v1.0); cite Shoeb (2009) and Goldberger et al. (2000) when using them.
 
 ## License

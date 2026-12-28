@@ -1,0 +1,51 @@
+Check: original cross-fold calibration (must match v17: SNN q1 latency 14.1+-0.4 s, warning 0.87%, alarm 25.4 s; CNN 12.7+-0.6 s, 0.70%, 32.0 s)
+  SNN gate q1        91.6+-0.8% 0.69+-0.26 FA/h  latency 13.9+-0.4 s  warning 0.87%  alarm 25.4 s
+  CNN                89.7+-1.3% 0.25+-0.06 FA/h  latency 12.7+-0.5 s  warning 0.70%  alarm 32.0 s
+
+Nested calibration (deployable thresholds), mean +- s.d. over seeds 0-4, all 24 cases
+  SNN no gate        94.1+-0.8% 1.54+-0.16 FA/h  seed range 1.37-1.75 FA/h  latency 12.9+-0.4 s  warning 1.37%  alarm 23.6 s
+  SNN gate q0        92.2+-0.6% 0.61+-0.03 FA/h  seed range 0.56-0.63 FA/h  latency 13.2+-0.4 s  warning 0.89%  alarm 27.8 s
+  SNN gate q1        92.1+-0.6% 0.51+-0.03 FA/h  seed range 0.49-0.56 FA/h  latency 13.5+-0.3 s  warning 0.85%  alarm 29.0 s
+  SNN 6-bit gate q1  92.4+-0.5% 0.49+-0.03 FA/h  seed range 0.43-0.52 FA/h  latency 13.4+-0.4 s  warning 0.86%  alarm 30.0 s
+  CNN                89.8+-1.4% 0.26+-0.06 FA/h  seed range 0.21-0.33 FA/h  latency 12.4+-0.4 s  warning 0.72%  alarm 32.5 s
+  gated CNN          88.4+-1.2% 0.18+-0.01 FA/h  seed range 0.16-0.20 FA/h  latency 13.5+-0.4 s  warning 0.67%  alarm 33.6 s
+  SNN gate q1: more detections than the CNN in 5 of 5 seeds
+  SNN 6-bit gate q1: more detections than the CNN in 5 of 5 seeds
+  gate q1 removes 67% of the false alarms of the ungated SNN (nested)
+
+Fixed threshold 0.5 (no calibration)
+  SNN 6-bit gate q1  96.0+-0.5% 2.45+-0.22 FA/h
+
+Per case, nested, mean +- s.d. over seeds (6-bit gated SNN and CNN)
+  chb01  SNN 100.0+- 0.0% 0.07+-0.00  CNN  94.3+- 7.8% 0.00+-0.00
+  chb02  SNN  93.3+-14.9% 0.53+-0.37  CNN 100.0+- 0.0% 0.53+-0.25
+  chb03  SNN 100.0+- 0.0% 0.03+-0.06  CNN 100.0+- 0.0% 0.44+-0.91
+  chb04  SNN  50.0+- 0.0% 0.16+-0.08  CNN  50.0+- 0.0% 0.07+-0.07
+  chb05  SNN 100.0+- 0.0% 0.00+-0.00  CNN 100.0+- 0.0% 0.00+-0.00
+  chb06  SNN  84.0+- 5.5% 0.26+-0.05  CNN  94.0+- 5.5% 0.04+-0.01
+  chb07  SNN 100.0+- 0.0% 0.08+-0.03  CNN 100.0+- 0.0% 0.09+-0.04
+  chb08  SNN 100.0+- 0.0% 0.34+-0.21  CNN 100.0+- 0.0% 0.62+-0.78
+  chb09  SNN 100.0+- 0.0% 0.02+-0.05  CNN  95.0+-11.2% 0.20+-0.13
+  chb10  SNN 100.0+- 0.0% 0.16+-0.05  CNN  97.1+- 6.4% 0.18+-0.06
+  chb11  SNN 100.0+- 0.0% 0.03+-0.08  CNN 100.0+- 0.0% 0.10+-0.23
+  chb12  SNN 100.0+- 0.0% 0.48+-0.05  CNN  94.1+- 3.3% 0.51+-0.06
+  chb13  SNN  91.7+- 5.9% 2.27+-0.40  CNN  91.7+- 0.0% 0.55+-0.15
+  chb14  SNN  77.5+- 5.6% 0.60+-0.11  CNN  90.0+- 5.6% 0.37+-0.32
+  chb15  SNN 100.0+- 0.0% 0.11+-0.04  CNN  94.0+- 5.5% 0.14+-0.06
+  chb16  SNN  66.0+- 8.9% 3.03+-0.52  CNN  16.0+- 8.9% 1.18+-1.77
+  chb17  SNN 100.0+- 0.0% 1.03+-0.49  CNN  93.3+-14.9% 0.00+-0.00
+  chb18  SNN  66.7+- 0.0% 0.96+-0.43  CNN 100.0+- 0.0% 0.58+-0.89
+  chb19  SNN 100.0+- 0.0% 1.08+-0.39  CNN 100.0+- 0.0% 0.27+-0.09
+  chb20  SNN  87.5+- 0.0% 0.12+-0.17  CNN  90.0+- 5.6% 0.16+-0.13
+  chb21  SNN  75.0+- 0.0% 0.05+-0.11  CNN 100.0+- 0.0% 0.00+-0.00
+  chb22  SNN 100.0+- 0.0% 0.20+-0.07  CNN 100.0+- 0.0% 0.00+-0.00
+  chb23  SNN 100.0+- 0.0% 0.28+-0.04  CNN  97.1+- 6.4% 0.20+-0.05
+  chb24  SNN 100.0+- 0.0% 1.31+-0.05  CNN  92.5+- 5.2% 0.56+-0.38
+  SNN: median case 100.0% at 0.23 FA/h; <80%: ['chb04', 'chb14', 'chb16', 'chb18', 'chb21']; >1 FA/h: ['chb13', 'chb16', 'chb17', 'chb19', 'chb24']; chb04 share of false alarms 1.9%
+  CNN: median case 96.1% at 0.19 FA/h; <80%: ['chb04', 'chb16']; >1 FA/h: ['chb16']; chb04 share of false alarms 1.6%
+
+Retrospective operating curves (global threshold on test outputs; not deployable), all seeds pooled
+  SNN gate q1        FA/h at 90% sensitivity 0.48; sensitivity at 0.5 FA/h 90.2%
+  SNN 6-bit gate q1  FA/h at 90% sensitivity 0.48; sensitivity at 0.5 FA/h 90.2%
+  CNN                FA/h at 90% sensitivity 0.22; sensitivity at 0.5 FA/h 95.2%
+  gated CNN          FA/h at 90% sensitivity 0.21; sensitivity at 0.5 FA/h 95.0%
